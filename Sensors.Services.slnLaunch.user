@@ -9,6 +9,10 @@
       {
         "Path": "Sesnor.SimulatorConsole\\Sesnor.SimulatorConsole.csproj",
         "Action": "Start"
+      },
+      {
+        "Path": "SensorReadingConsumer\\SensorReadingConsumer.csproj",
+        "Action": "Start"
       }
     ]
   }

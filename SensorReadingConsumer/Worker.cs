@@ -1,30 +1,50 @@
-using Sensor.Contacts.Events;
-using Sensor.Contacts.Interfaces;
-using Sensor.Contacts.Interfaces.EventBusRepo;
-using Sensor.Contacts.Interfaces.GenericRepo;
-using Sensor.DTO.Classes;
+using Microsoft.AspNetCore.Connections;
+using RabbitMQ.Client;
+using RabbitMQ.Client.Events;
+using Sensor.Contacts;
+using System.Text;
+using System.Text.Json;
 
-namespace SensorReadingConsumer
+public class Worker : BackgroundService
 {
-    public class Worker : BackgroundService
+    protected override async Task ExecuteAsync(CancellationToken stoppingToken)
     {
-        private readonly ILogger<Worker> _logger;
-        private readonly IEventBus _eventBus;
-
-        public Worker(ILogger<Worker> logger, IEventBus eventBus)
+        var factory = new ConnectionFactory
         {
-            _logger = logger;
-            _eventBus = eventBus;
-        }
+            HostName = "localhost"
+        };
 
-        private readonly IRepository<SensorReadingDto> _repository;
+        var connection = await factory.CreateConnectionAsync();
+        var channel =await connection.CreateChannelAsync();
 
-        protected override async Task ExecuteAsync(CancellationToken stoppingToken)
+        await channel.QueueDeclareAsync(
+            queue: "sensor-readings",
+            durable: false,
+            exclusive: false,
+            autoDelete: false,
+            arguments: null);
+
+        var consumer = new AsyncEventingBasicConsumer(channel);
+
+        consumer.ReceivedAsync += async (sender, eventArgs) =>
         {
-            await foreach (var evt in _eventBus.ConsumeAsync<SensorReadingEvent>())
-            {
-                await _repository.SaveAsync(evt);
-            }
-        }
+            var body = eventArgs.Body.ToArray();
+            var message = Encoding.UTF8.GetString(body);
+
+            Console.WriteLine($"Received: {message}");
+
+            // Deserialize if needed
+            // var reading = JsonSerializer.Deserialize<SensorReadingDto>(message);
+
+            await Task.CompletedTask;
+        };
+
+        await channel.BasicConsumeAsync(
+            queue: "sensor-readings",
+            autoAck: true,
+            consumer: consumer);
+
+        Console.WriteLine("Waiting for messages...");
+        Console.ReadLine();
     }
 }
