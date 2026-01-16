@@ -1,0 +1,15 @@
+D:\My Projects\Sensors.Services\Sesnor.Authentication\bin\Debug\net8.0\Sesnor.Authentication.deps.json
+D:\My Projects\Sensors.Services\Sesnor.Authentication\bin\Debug\net8.0\Sesnor.Authentication.dll
+D:\My Projects\Sensors.Services\Sesnor.Authentication\bin\Debug\net8.0\Sesnor.Authentication.pdb
+D:\My Projects\Sensors.Services\Sesnor.Authentication\bin\Debug\net8.0\Sensor.DTO.dll
+D:\My Projects\Sensors.Services\Sesnor.Authentication\bin\Debug\net8.0\Sensor.DTO.pdb
+D:\My Projects\Sensors.Services\Sesnor.Authentication\obj\Debug\net8.0\Sesnor.Authentication.csproj.AssemblyReference.cache
+D:\My Projects\Sensors.Services\Sesnor.Authentication\obj\Debug\net8.0\Sesnor.Authentication.GeneratedMSBuildEditorConfig.editorconfig
+D:\My Projects\Sensors.Services\Sesnor.Authentication\obj\Debug\net8.0\Sesnor.Authentication.AssemblyInfoInputs.cache
+D:\My Projects\Sensors.Services\Sesnor.Authentication\obj\Debug\net8.0\Sesnor.Authentication.AssemblyInfo.cs
+D:\My Projects\Sensors.Services\Sesnor.Authentication\obj\Debug\net8.0\Sesnor.Authentication.csproj.CoreCompileInputs.cache
+D:\My Projects\Sensors.Services\Sesnor.Authentication\obj\Debug\net8.0\Sesnor.A.994DD306.Up2Date
+D:\My Projects\Sensors.Services\Sesnor.Authentication\obj\Debug\net8.0\Sesnor.Authentication.dll
+D:\My Projects\Sensors.Services\Sesnor.Authentication\obj\Debug\net8.0\refint\Sesnor.Authentication.dll
+D:\My Projects\Sensors.Services\Sesnor.Authentication\obj\Debug\net8.0\Sesnor.Authentication.pdb
+D:\My Projects\Sensors.Services\Sesnor.Authentication\obj\Debug\net8.0\ref\Sesnor.Authentication.dll

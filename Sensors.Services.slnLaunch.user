@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Sensors MiicroServices\\Sensors.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Sesnor.SimulatorConsole\\Sesnor.SimulatorConsole.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

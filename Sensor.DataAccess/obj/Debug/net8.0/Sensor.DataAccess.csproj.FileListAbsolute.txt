@@ -1,0 +1,28 @@
+D:\My Projects\Sensors MiicroServices\Sensor.DataAccess\bin\Debug\net8.0\Sensor.DataAccess.deps.json
+D:\My Projects\Sensors MiicroServices\Sensor.DataAccess\bin\Debug\net8.0\Sensor.DataAccess.runtimeconfig.json
+D:\My Projects\Sensors MiicroServices\Sensor.DataAccess\bin\Debug\net8.0\Sensor.DataAccess.dll
+D:\My Projects\Sensors MiicroServices\Sensor.DataAccess\bin\Debug\net8.0\Sensor.DataAccess.pdb
+D:\My Projects\Sensors MiicroServices\Sensor.DataAccess\obj\Debug\net8.0\Sensor.DataAccess.csproj.AssemblyReference.cache
+D:\My Projects\Sensors MiicroServices\Sensor.DataAccess\obj\Debug\net8.0\Sensor.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\My Projects\Sensors MiicroServices\Sensor.DataAccess\obj\Debug\net8.0\Sensor.DataAccess.AssemblyInfoInputs.cache
+D:\My Projects\Sensors MiicroServices\Sensor.DataAccess\obj\Debug\net8.0\Sensor.DataAccess.AssemblyInfo.cs
+D:\My Projects\Sensors MiicroServices\Sensor.DataAccess\obj\Debug\net8.0\Sensor.DataAccess.csproj.CoreCompileInputs.cache
+D:\My Projects\Sensors MiicroServices\Sensor.DataAccess\obj\Debug\net8.0\Sensor.DataAccess.dll
+D:\My Projects\Sensors MiicroServices\Sensor.DataAccess\obj\Debug\net8.0\refint\Sensor.DataAccess.dll
+D:\My Projects\Sensors MiicroServices\Sensor.DataAccess\obj\Debug\net8.0\Sensor.DataAccess.pdb
+D:\My Projects\Sensors MiicroServices\Sensor.DataAccess\obj\Debug\net8.0\Sensor.DataAccess.genruntimeconfig.cache
+D:\My Projects\Sensors MiicroServices\Sensor.DataAccess\obj\Debug\net8.0\ref\Sensor.DataAccess.dll
+D:\My Projects\Sensors.Services\Sensor.DataAccess\bin\Debug\net8.0\Sensor.DataAccess.deps.json
+D:\My Projects\Sensors.Services\Sensor.DataAccess\bin\Debug\net8.0\Sensor.DataAccess.runtimeconfig.json
+D:\My Projects\Sensors.Services\Sensor.DataAccess\bin\Debug\net8.0\Sensor.DataAccess.dll
+D:\My Projects\Sensors.Services\Sensor.DataAccess\bin\Debug\net8.0\Sensor.DataAccess.pdb
+D:\My Projects\Sensors.Services\Sensor.DataAccess\obj\Debug\net8.0\Sensor.DataAccess.csproj.AssemblyReference.cache
+D:\My Projects\Sensors.Services\Sensor.DataAccess\obj\Debug\net8.0\Sensor.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\My Projects\Sensors.Services\Sensor.DataAccess\obj\Debug\net8.0\Sensor.DataAccess.AssemblyInfoInputs.cache
+D:\My Projects\Sensors.Services\Sensor.DataAccess\obj\Debug\net8.0\Sensor.DataAccess.AssemblyInfo.cs
+D:\My Projects\Sensors.Services\Sensor.DataAccess\obj\Debug\net8.0\Sensor.DataAccess.csproj.CoreCompileInputs.cache
+D:\My Projects\Sensors.Services\Sensor.DataAccess\obj\Debug\net8.0\Sensor.DataAccess.dll
+D:\My Projects\Sensors.Services\Sensor.DataAccess\obj\Debug\net8.0\refint\Sensor.DataAccess.dll
+D:\My Projects\Sensors.Services\Sensor.DataAccess\obj\Debug\net8.0\Sensor.DataAccess.pdb
+D:\My Projects\Sensors.Services\Sensor.DataAccess\obj\Debug\net8.0\Sensor.DataAccess.genruntimeconfig.cache
+D:\My Projects\Sensors.Services\Sensor.DataAccess\obj\Debug\net8.0\ref\Sensor.DataAccess.dll

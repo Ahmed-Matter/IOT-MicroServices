@@ -1,0 +1,6 @@
+@Sensors_MiicroServices_HostAddress = http://localhost:5020
+
+GET {{Sensors_MiicroServices_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

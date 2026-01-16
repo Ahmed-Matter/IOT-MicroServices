@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\My Projects\\Sensors.Services\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{455E902E-6386-40E5-A6F2-2F9DF355C80E}|Sensors MiicroServices\\Sensors.API.csproj|d:\\my projects\\sensors.services\\sensors miicroservices\\services\\sensoringestiongrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{455E902E-6386-40E5-A6F2-2F9DF355C80E}|Sensors MiicroServices\\Sensors.API.csproj|solutionrelative:sensors miicroservices\\services\\sensoringestiongrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2A62E3-212E-4CD3-B98F-D1534939406A}|Sesnor.SimulatorConsole\\Sesnor.SimulatorConsole.csproj|d:\\my projects\\sensors.services\\sesnor.simulatorconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2A62E3-212E-4CD3-B98F-D1534939406A}|Sesnor.SimulatorConsole\\Sesnor.SimulatorConsole.csproj|solutionrelative:sesnor.simulatorconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{455E902E-6386-40E5-A6F2-2F9DF355C80E}|Sensors MiicroServices\\Sensors.API.csproj|d:\\my projects\\sensors.services\\sensors miicroservices\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{455E902E-6386-40E5-A6F2-2F9DF355C80E}|Sensors MiicroServices\\Sensors.API.csproj|solutionrelative:sensors miicroservices\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B679D546-1C52-4114-B5AE-4C3B10DD4BA0}|Sensor.Simulator1\\Sensor.Simulator.csproj|d:\\my projects\\sensors.services\\sensor.simulator1\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B679D546-1C52-4114-B5AE-4C3B10DD4BA0}|Sensor.Simulator1\\Sensor.Simulator.csproj|solutionrelative:sensor.simulator1\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{455E902E-6386-40E5-A6F2-2F9DF355C80E}|Sensors MiicroServices\\Sensors.API.csproj|d:\\my projects\\sensors.services\\sensors miicroservices\\controllers\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{455E902E-6386-40E5-A6F2-2F9DF355C80E}|Sensors MiicroServices\\Sensors.API.csproj|solutionrelative:sensors miicroservices\\controllers\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B679D546-1C52-4114-B5AE-4C3B10DD4BA0}|Sensor.Simulator1\\Sensor.Simulator.csproj|d:\\my projects\\sensors.services\\sensor.simulator1\\sensor.simulator.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B679D546-1C52-4114-B5AE-4C3B10DD4BA0}|Sensor.Simulator1\\Sensor.Simulator.csproj|solutionrelative:sensor.simulator1\\sensor.simulator.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{455E902E-6386-40E5-A6F2-2F9DF355C80E}|Sensors MiicroServices\\Sensors.API.csproj|d:\\my projects\\sensors.services\\sensors miicroservices\\controllers\\devicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{455E902E-6386-40E5-A6F2-2F9DF355C80E}|Sensors MiicroServices\\Sensors.API.csproj|solutionrelative:sensors miicroservices\\controllers\\devicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{860F63A0-B538-470A-BEED-F70AD581E02E}|Sensor.Contacts\\Sensor.Contacts.csproj|d:\\my projects\\sensors.services\\sensor.contacts\\protos\\sensor.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{860F63A0-B538-470A-BEED-F70AD581E02E}|Sensor.Contacts\\Sensor.Contacts.csproj|solutionrelative:sensor.contacts\\protos\\sensor.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{455E902E-6386-40E5-A6F2-2F9DF355C80E}|Sensors MiicroServices\\Sensors.API.csproj|d:\\my projects\\sensors.services\\sensors miicroservices\\sensors.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{455E902E-6386-40E5-A6F2-2F9DF355C80E}|Sensors MiicroServices\\Sensors.API.csproj|solutionrelative:sensors miicroservices\\sensors.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC82FC79-3679-493A-8AE4-3BEC9673D793}|Sesnor.Authentication\\Sesnor.Authentication.csproj|d:\\my projects\\sensors.services\\sesnor.authentication\\services\\serviceauthrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC82FC79-3679-493A-8AE4-3BEC9673D793}|Sesnor.Authentication\\Sesnor.Authentication.csproj|solutionrelative:sesnor.authentication\\services\\serviceauthrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC82FC79-3679-493A-8AE4-3BEC9673D793}|Sesnor.Authentication\\Sesnor.Authentication.csproj|d:\\my projects\\sensors.services\\sesnor.authentication\\services\\iserviceauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC82FC79-3679-493A-8AE4-3BEC9673D793}|Sesnor.Authentication\\Sesnor.Authentication.csproj|solutionrelative:sesnor.authentication\\services\\iserviceauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{392DE04C-4ECB-4957-8DBF-6969E8A9C4D4}|Sensor.MQTTworker\\Sensor.MQTTworker.csproj|d:\\my projects\\sensors.services\\sensor.mqttworker\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{392DE04C-4ECB-4957-8DBF-6969E8A9C4D4}|Sensor.MQTTworker\\Sensor.MQTTworker.csproj|solutionrelative:sensor.mqttworker\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{455E902E-6386-40E5-A6F2-2F9DF355C80E}|Sensors MiicroServices\\Sensors.API.csproj|d:\\my projects\\sensors.services\\sensors miicroservices\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{455E902E-6386-40E5-A6F2-2F9DF355C80E}|Sensors MiicroServices\\Sensors.API.csproj|solutionrelative:sensors miicroservices\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{455E902E-6386-40E5-A6F2-2F9DF355C80E}|Sensors MiicroServices\\Sensors.API.csproj|d:\\my projects\\sensors.services\\sensors miicroservices\\sensors.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{455E902E-6386-40E5-A6F2-2F9DF355C80E}|Sensors MiicroServices\\Sensors.API.csproj|solutionrelative:sensors miicroservices\\sensors.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{455E902E-6386-40E5-A6F2-2F9DF355C80E}|Sensors MiicroServices\\Sensors.API.csproj|d:\\my projects\\sensors.services\\sensors miicroservices\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{455E902E-6386-40E5-A6F2-2F9DF355C80E}|Sensors MiicroServices\\Sensors.API.csproj|solutionrelative:sensors miicroservices\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{860F63A0-B538-470A-BEED-F70AD581E02E}|Sensor.Contacts\\Sensor.Contacts.csproj|d:\\my projects\\sensors.services\\sensor.contacts\\mappingprofile\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{860F63A0-B538-470A-BEED-F70AD581E02E}|Sensor.Contacts\\Sensor.Contacts.csproj|solutionrelative:sensor.contacts\\mappingprofile\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375446D6-3415-44DE-B205-5D5DCB19DA1F}|Sensor.Service\\Sensor.Service.csproj|d:\\my projects\\sensors.services\\sensor.service\\repositories\\timeseriesrepo\\itimerseries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{375446D6-3415-44DE-B205-5D5DCB19DA1F}|Sensor.Service\\Sensor.Service.csproj|solutionrelative:sensor.service\\repositories\\timeseriesrepo\\itimerseries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{266D884D-59F2-4AD5-84D1-29BC349EBF6F}|Sensor.DTO\\Sensor.DTO.csproj|d:\\my projects\\sensors.services\\sensor.dto\\classes\\timeseriesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{266D884D-59F2-4AD5-84D1-29BC349EBF6F}|Sensor.DTO\\Sensor.DTO.csproj|solutionrelative:sensor.dto\\classes\\timeseriesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{266D884D-59F2-4AD5-84D1-29BC349EBF6F}|Sensor.DTO\\Sensor.DTO.csproj|d:\\my projects\\sensors.services\\sensor.dto\\classes\\sensorreadingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{266D884D-59F2-4AD5-84D1-29BC349EBF6F}|Sensor.DTO\\Sensor.DTO.csproj|solutionrelative:sensor.dto\\classes\\sensorreadingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{266D884D-59F2-4AD5-84D1-29BC349EBF6F}|Sensor.DTO\\Sensor.DTO.csproj|d:\\my projects\\sensors.services\\sensor.dto\\classes\\tokenresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{266D884D-59F2-4AD5-84D1-29BC349EBF6F}|Sensor.DTO\\Sensor.DTO.csproj|solutionrelative:sensor.dto\\classes\\tokenresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sensors MiicroServices\\Program.cs",
+              "RelativeDocumentMoniker": "Sensors MiicroServices\\Program.cs",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sensors MiicroServices\\Program.cs",
+              "RelativeToolTip": "Sensors MiicroServices\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T12:03:38.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TokenController.cs",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sensors MiicroServices\\Controllers\\TokenController.cs",
+              "RelativeDocumentMoniker": "Sensors MiicroServices\\Controllers\\TokenController.cs",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sensors MiicroServices\\Controllers\\TokenController.cs",
+              "RelativeToolTip": "Sensors MiicroServices\\Controllers\\TokenController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAnwA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T04:07:59.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IServiceAuth.cs",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sesnor.Authentication\\Services\\IServiceAuth.cs",
+              "RelativeDocumentMoniker": "Sesnor.Authentication\\Services\\IServiceAuth.cs",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sesnor.Authentication\\Services\\IServiceAuth.cs",
+              "RelativeToolTip": "Sesnor.Authentication\\Services\\IServiceAuth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T08:10:47.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sesnor.SimulatorConsole\\Program.cs",
+              "RelativeDocumentMoniker": "Sesnor.SimulatorConsole\\Program.cs",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sesnor.SimulatorConsole\\Program.cs",
+              "RelativeToolTip": "Sesnor.SimulatorConsole\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwCkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T04:30:17.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SensorIngestionGrpcService.cs",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sensors MiicroServices\\Services\\SensorIngestionGrpcService.cs",
+              "RelativeDocumentMoniker": "Sensors MiicroServices\\Services\\SensorIngestionGrpcService.cs",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sensors MiicroServices\\Services\\SensorIngestionGrpcService.cs",
+              "RelativeToolTip": "Sensors MiicroServices\\Services\\SensorIngestionGrpcService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T04:06:57.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DeviceController.cs",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sensors MiicroServices\\Controllers\\DeviceController.cs",
+              "RelativeDocumentMoniker": "Sensors MiicroServices\\Controllers\\DeviceController.cs",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sensors MiicroServices\\Controllers\\DeviceController.cs",
+              "RelativeToolTip": "Sensors MiicroServices\\Controllers\\DeviceController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAIBJwBoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T11:50:05.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Device.cs",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sensor.Simulator1\\Device.cs",
+              "RelativeDocumentMoniker": "Sensor.Simulator1\\Device.cs",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sensor.Simulator1\\Device.cs",
+              "RelativeToolTip": "Sensor.Simulator1\\Device.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAACAAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T04:11:52.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Sensor.Simulator.csproj",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sensor.Simulator1\\Sensor.Simulator.csproj",
+              "RelativeDocumentMoniker": "Sensor.Simulator1\\Sensor.Simulator.csproj",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sensor.Simulator1\\Sensor.Simulator.csproj",
+              "RelativeToolTip": "Sensor.Simulator1\\Sensor.Simulator.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-14T04:27:04.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sensor.MQTTworker\\Worker.cs",
+              "RelativeDocumentMoniker": "Sensor.MQTTworker\\Worker.cs",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sensor.MQTTworker\\Worker.cs",
+              "RelativeToolTip": "Sensor.MQTTworker\\Worker.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAEBdwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T08:08:37.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "sensor.proto",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sensor.Contacts\\Protos\\sensor.proto",
+              "RelativeDocumentMoniker": "Sensor.Contacts\\Protos\\sensor.proto",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sensor.Contacts\\Protos\\sensor.proto",
+              "RelativeToolTip": "Sensor.Contacts\\Protos\\sensor.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2026-01-11T11:16:02.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ServiceAuthRepo.cs",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sesnor.Authentication\\Services\\ServiceAuthRepo.cs",
+              "RelativeDocumentMoniker": "Sesnor.Authentication\\Services\\ServiceAuthRepo.cs",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sesnor.Authentication\\Services\\ServiceAuthRepo.cs",
+              "RelativeToolTip": "Sesnor.Authentication\\Services\\ServiceAuthRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T08:12:09.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Sensors.API.csproj",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sensors MiicroServices\\Sensors.API.csproj",
+              "RelativeDocumentMoniker": "Sensors MiicroServices\\Sensors.API.csproj",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sensors MiicroServices\\Sensors.API.csproj",
+              "RelativeToolTip": "Sensors MiicroServices\\Sensors.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-14T03:39:40.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TokenResponse.cs",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sensor.DTO\\Classes\\TokenResponse.cs",
+              "RelativeDocumentMoniker": "Sensor.DTO\\Classes\\TokenResponse.cs",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sensor.DTO\\Classes\\TokenResponse.cs",
+              "RelativeToolTip": "Sensor.DTO\\Classes\\TokenResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T08:20:15.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sensors MiicroServices\\appsettings.json",
+              "RelativeDocumentMoniker": "Sensors MiicroServices\\appsettings.json",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sensors MiicroServices\\appsettings.json",
+              "RelativeToolTip": "Sensors MiicroServices\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-13T04:05:48.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Sensors.API",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sensors MiicroServices\\Sensors.API.csproj",
+              "RelativeDocumentMoniker": "Sensors MiicroServices\\Sensors.API.csproj",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sensors MiicroServices\\Sensors.API.csproj",
+              "RelativeToolTip": "Sensors MiicroServices\\Sensors.API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-12T05:00:29.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sensors MiicroServices\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Sensors MiicroServices\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sensors MiicroServices\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Sensors MiicroServices\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAMBdwBoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-12T04:40:06.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sensor.Contacts\\MappingProfile\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Sensor.Contacts\\MappingProfile\\MappingProfile.cs",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sensor.Contacts\\MappingProfile\\MappingProfile.cs",
+              "RelativeToolTip": "Sensor.Contacts\\MappingProfile\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T11:57:49.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ITimerseries.cs",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sensor.Service\\Repositories\\TimeseriesRepo\\ITimerseries.cs",
+              "RelativeDocumentMoniker": "Sensor.Service\\Repositories\\TimeseriesRepo\\ITimerseries.cs",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sensor.Service\\Repositories\\TimeseriesRepo\\ITimerseries.cs",
+              "RelativeToolTip": "Sensor.Service\\Repositories\\TimeseriesRepo\\ITimerseries.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T11:51:57.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TimeSeriesDto.cs",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sensor.DTO\\Classes\\TimeSeriesDto.cs",
+              "RelativeDocumentMoniker": "Sensor.DTO\\Classes\\TimeSeriesDto.cs",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sensor.DTO\\Classes\\TimeSeriesDto.cs",
+              "RelativeToolTip": "Sensor.DTO\\Classes\\TimeSeriesDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T11:51:50.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SensorReadingDto.cs",
+              "DocumentMoniker": "D:\\My Projects\\Sensors.Services\\Sensor.DTO\\Classes\\SensorReadingDto.cs",
+              "RelativeDocumentMoniker": "Sensor.DTO\\Classes\\SensorReadingDto.cs",
+              "ToolTip": "D:\\My Projects\\Sensors.Services\\Sensor.DTO\\Classes\\SensorReadingDto.cs",
+              "RelativeToolTip": "Sensor.DTO\\Classes\\SensorReadingDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T11:47:25.75Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

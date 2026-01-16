@@ -1,0 +1,17 @@
+D:\My Projects\Sensors.Services\Sensor.Service\bin\Debug\net8.0\Sensor.Service.deps.json
+D:\My Projects\Sensors.Services\Sensor.Service\bin\Debug\net8.0\Sensor.Service.dll
+D:\My Projects\Sensors.Services\Sensor.Service\bin\Debug\net8.0\Sensor.Service.pdb
+D:\My Projects\Sensors.Services\Sensor.Service\bin\Debug\net8.0\Sensor.DataAccess.dll
+D:\My Projects\Sensors.Services\Sensor.Service\bin\Debug\net8.0\Sensor.DTO.dll
+D:\My Projects\Sensors.Services\Sensor.Service\bin\Debug\net8.0\Sensor.DataAccess.pdb
+D:\My Projects\Sensors.Services\Sensor.Service\bin\Debug\net8.0\Sensor.DTO.pdb
+D:\My Projects\Sensors.Services\Sensor.Service\obj\Debug\net8.0\Sensor.Service.csproj.AssemblyReference.cache
+D:\My Projects\Sensors.Services\Sensor.Service\obj\Debug\net8.0\Sensor.Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\My Projects\Sensors.Services\Sensor.Service\obj\Debug\net8.0\Sensor.Service.AssemblyInfoInputs.cache
+D:\My Projects\Sensors.Services\Sensor.Service\obj\Debug\net8.0\Sensor.Service.AssemblyInfo.cs
+D:\My Projects\Sensors.Services\Sensor.Service\obj\Debug\net8.0\Sensor.Service.csproj.CoreCompileInputs.cache
+D:\My Projects\Sensors.Services\Sensor.Service\obj\Debug\net8.0\Sensor.S.49C38CBF.Up2Date
+D:\My Projects\Sensors.Services\Sensor.Service\obj\Debug\net8.0\Sensor.Service.dll
+D:\My Projects\Sensors.Services\Sensor.Service\obj\Debug\net8.0\refint\Sensor.Service.dll
+D:\My Projects\Sensors.Services\Sensor.Service\obj\Debug\net8.0\Sensor.Service.pdb
+D:\My Projects\Sensors.Services\Sensor.Service\obj\Debug\net8.0\ref\Sensor.Service.dll

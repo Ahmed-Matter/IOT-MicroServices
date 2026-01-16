@@ -1,0 +1,11 @@
+D:\My Projects\Sensors.Services\Sensor.DTO\bin\Debug\net8.0\Sensor.DTO.deps.json
+D:\My Projects\Sensors.Services\Sensor.DTO\bin\Debug\net8.0\Sensor.DTO.dll
+D:\My Projects\Sensors.Services\Sensor.DTO\bin\Debug\net8.0\Sensor.DTO.pdb
+D:\My Projects\Sensors.Services\Sensor.DTO\obj\Debug\net8.0\Sensor.DTO.GeneratedMSBuildEditorConfig.editorconfig
+D:\My Projects\Sensors.Services\Sensor.DTO\obj\Debug\net8.0\Sensor.DTO.AssemblyInfoInputs.cache
+D:\My Projects\Sensors.Services\Sensor.DTO\obj\Debug\net8.0\Sensor.DTO.AssemblyInfo.cs
+D:\My Projects\Sensors.Services\Sensor.DTO\obj\Debug\net8.0\Sensor.DTO.csproj.CoreCompileInputs.cache
+D:\My Projects\Sensors.Services\Sensor.DTO\obj\Debug\net8.0\Sensor.DTO.dll
+D:\My Projects\Sensors.Services\Sensor.DTO\obj\Debug\net8.0\refint\Sensor.DTO.dll
+D:\My Projects\Sensors.Services\Sensor.DTO\obj\Debug\net8.0\Sensor.DTO.pdb
+D:\My Projects\Sensors.Services\Sensor.DTO\obj\Debug\net8.0\ref\Sensor.DTO.dll
